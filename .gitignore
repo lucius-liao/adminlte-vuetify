@@ -1,0 +1,64 @@
+# ============================
+# Logs
+# ============================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pnpm-error.log*
+
+# ============================
+# Node
+# ============================
+node_modules/
+npm-cache/
+
+# ============================
+# Vite / Vue build output
+# ============================
+dist/
+dist-ssr/
+*.local
+
+# Vite cache
+.vite/
+
+# ============================
+# Vue Auto Imports (should NOT be committed)
+# ============================
+auto-imports.d.ts
+components.d.ts
+typed-router.d.ts
+.eslintrc-auto-import.json
+
+# ============================
+# Env files
+# ============================
+.env
+.env.*
+!.env.example
+
+# ============================
+# Editor & System files
+# ============================
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.tmp
+
+# ============================
+# Optional: TypeScript build info (if exists)
+# ============================
+*.tsbuildinfo
+
+# ============================
+# Test coverage
+# ============================
+coverage/
